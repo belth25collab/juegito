@@ -1,6 +1,6 @@
 {
-  "version": "2.6.03",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/belth25collab/juegito/releases/download/v2.6.03/PIXEL_SURVIVAL.apk",
-  "notes": "Aviso de actualizacion dentro del juego. Artefactos opcionales de 0 a 3."
+  "version": "2.7.01",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/belth25collab/juegito/releases/download/v2.7.01/PIXEL_SURVIVAL.2.apk",
+  "notes": "Ranking mundial en linea con base de datos MySQL: puntajes, jugadores y partidas por modo. Artefactos opcionales de 0 a 3."
 }
