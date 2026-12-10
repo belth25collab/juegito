@@ -11,7 +11,9 @@ const app = express();
 app.use(cors()); // el juego (APK / WebView) llama desde cualquier origen
 app.use(express.json({ limit: '64kb' }));
 
-const pool = mysql.createPool({
+const pool = process.env.MYSQL_URL || process.env.MYSQL_PUBLIC_URL
+  ? mysql.createPool(process.env.MYSQL_URL || process.env.MYSQL_PUBLIC_URL)
+  : mysql.createPool({
   host: process.env.DB_HOST || process.env.MYSQLHOST || 'localhost',
   port: Number(process.env.DB_PORT || process.env.MYSQLPORT || 3306),
   user: process.env.DB_USER || process.env.MYSQLUSER || 'root',
@@ -132,7 +134,7 @@ async function initDB() {
     console.log('Tablas users/scores listas');
   } catch (err) {
     console.error('initDB error (revisa las variables de MySQL):', err);
-    console.error('DB config usada: host=' + (process.env.DB_HOST || process.env.MYSQLHOST) + ' port=' + (process.env.DB_PORT || process.env.MYSQLPORT) + ' user=' + (process.env.DB_USER || process.env.MYSQLUSER) + ' db=' + (process.env.DB_NAME || process.env.MYSQLDATABASE));
+    console.error('DB config usada: host=' + (process.env.DB_HOST || process.env.MYSQLHOST) + ' port=' + (process.env.DB_PORT || process.env.MYSQLPORT) + ' user=' + (process.env.DB_USER || process.env.MYSQLUSER) + ' db=' + (process.env.DB_NAME || process.env.MYSQLDATABASE) + ' mysql_url_set=' + Boolean(process.env.MYSQL_URL || process.env.MYSQL_PUBLIC_URL));
   }
 }
 
