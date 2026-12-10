@@ -107,6 +107,36 @@ app.get('/api/stats', async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log('PIXEL SURVIVAL ranking API en puerto ' + PORT);
+
+// Crear las tablas si no existen (para Railway, donde la base empieza vacia).
+async function initDB() {
+  try {
+    await pool.query(`CREATE TABLE IF NOT EXISTS users (
+      id INT AUTO_INCREMENT PRIMARY KEY,
+      device_id VARCHAR(64) UNIQUE NOT NULL,
+      username VARCHAR(32) NOT NULL,
+      first_seen DATETIME DEFAULT CURRENT_TIMESTAMP,
+      last_seen DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    )`);
+    await pool.query(`CREATE TABLE IF NOT EXISTS scores (
+      id INT AUTO_INCREMENT PRIMARY KEY,
+      user_id INT NOT NULL,
+      mode ENUM('normal','infinito','jefe','2jugadores') NOT NULL,
+      level INT,
+      score INT NOT NULL,
+      kills INT DEFAULT 0,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+      FOREIGN KEY (user_id) REFERENCES users(id),
+      INDEX idx_mode_score (mode, score DESC)
+    )`);
+    console.log('Tablas users/scores listas');
+  } catch (err) {
+    console.error('initDB error (revisa las variables de MySQL):', err.message);
+  }
+}
+
+initDB().then(() => {
+  app.listen(PORT, () => {
+    console.log('PIXEL SURVIVAL ranking API en puerto ' + PORT);
+  });
 });
