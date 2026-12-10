@@ -131,7 +131,8 @@ async function initDB() {
     )`);
     console.log('Tablas users/scores listas');
   } catch (err) {
-    console.error('initDB error (revisa las variables de MySQL):', err.message);
+    console.error('initDB error (revisa las variables de MySQL):', err);
+    console.error('DB config usada: host=' + (process.env.DB_HOST || process.env.MYSQLHOST) + ' port=' + (process.env.DB_PORT || process.env.MYSQLPORT) + ' user=' + (process.env.DB_USER || process.env.MYSQLUSER) + ' db=' + (process.env.DB_NAME || process.env.MYSQLDATABASE));
   }
 }
 
