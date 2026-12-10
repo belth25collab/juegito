@@ -1,6 +1,6 @@
 {
-  "version": "2.7.01",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/belth25collab/juegito/releases/download/v2.7.01/PIXEL_SURVIVAL.2.apk",
-  "notes": "Ranking mundial en linea con base de datos MySQL: puntajes, jugadores y partidas por modo. Artefactos opcionales de 0 a 3."
+  "version": "2.7.02",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/belth25collab/juegito/releases/download/v2.7.002/PIXEL_SURVIVAL.3.apk",
+  "notes": "Ranking mundial en Railway con direccion fija: puntajes, jugadores y partidas por modo. Ya no depende de la PC ni del tunel."
 }
