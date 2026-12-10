@@ -1,6 +1,6 @@
 {
-  "version": "2.8.3",
-  "versionCode": 27,
-  "apkUrl": "https://tinyurl.com/2yfzar9b",
-  "notes": "V 2.8.3: HUD en una sola línea negra fina (vida, nivel, oleada, minimapa, pausa y engrane dentro de la línea); velocidad base del personaje de 2.2 a 1.9 para mejor control táctil; pase Frenesí Navideño limpio (sin letritas, barra EXP abajo con EXP (x/100) dentro, botones chicos, vista previa del personaje) y 20 artefactos en el pase (7 gratis + 13 élite)."
+  "version": "2.8.4",
+  "versionCode": 28,
+  "apkUrl": "https://tinyurl.com/27ht2xt7",
+  "notes": "V 2.8.4 (sugerencias de jugadores): nivel 1 más fácil (oleadas 1-3 con menos enemigos y más despacio); la bolita morada ahora carga el BOOM al 100% con una sola; vida de 100 HP con barra en el HUD (cada golpe quita 25) y bolitas rojas de curación (2 bolitas = +25 de vida)."
 }
