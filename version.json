@@ -1,6 +1,6 @@
 {
-  "version": "2.7.02",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/belth25collab/juegito/releases/download/v2.7.002/PIXEL_SURVIVAL.3.apk",
-  "notes": "Ranking mundial en Railway con direccion fija: puntajes, jugadores y partidas por modo. Ya no depende de la PC ni del tunel."
+  "version": "2.8.3",
+  "versionCode": 27,
+  "apkUrl": "https://tinyurl.com/2yfzar9b",
+  "notes": "V 2.8.3: HUD en una sola línea negra fina (vida, nivel, oleada, minimapa, pausa y engrane dentro de la línea); velocidad base del personaje de 2.2 a 1.9 para mejor control táctil; pase Frenesí Navideño limpio (sin letritas, barra EXP abajo con EXP (x/100) dentro, botones chicos, vista previa del personaje) y 20 artefactos en el pase (7 gratis + 13 élite)."
 }
